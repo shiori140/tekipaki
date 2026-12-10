@@ -9,5 +9,8 @@
   },
   "devDependencies": {
     "@tauri-apps/cli": "^2"
+  },
+  "engines": {
+    "node": "^22.24.0 || ^24.24.0"
   }
 }
